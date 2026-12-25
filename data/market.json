@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-24T11:20:37.626Z",
+  "updated": "2026-12-25T11:26:39.909Z",
   "items": {
     "nifty": {
       "label": "NIFTY 50",
       "value": 25280.4,
       "change": -245.6,
       "changePct": -0.96,
-      "asOf": "2026-12-24T10:08:20.000Z"
+      "asOf": "2026-12-24T00:00:00.000Z"
     },
     "gsec": {
       "label": "IN 10Y G-Sec",
       "value": 7.272,
       "change": 0.028,
       "changePct": -0.189,
-      "asOf": "2026-12-24T11:19:06.000Z"
+      "asOf": "2026-12-24T11:30:08.000Z"
     },
     "usdinr": {
       "label": "USD/INR",
-      "value": 92.93,
-      "change": 0.085,
-      "changePct": 0.0916,
-      "asOf": "2026-12-24T10:02:00.000Z"
+      "value": 92.8371,
+      "change": 0,
+      "changePct": 0,
+      "asOf": "2026-12-24T14:46:00.000Z"
     }
   }
 }
